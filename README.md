@@ -62,7 +62,7 @@
 
 <div align="center">
  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Lyscri&cache_id=1798414096&theme=dark&hide_border=true" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=Lyscri&cache_id=1798433027&theme=dark&hide_border=true" alt="GitHub Streak" />
   </a>
 </div>
 
